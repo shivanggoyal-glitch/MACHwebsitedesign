@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MachTravel | Travel Beyond Your Imagination</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand-wrap">
+        <div class="brand">
+            <img src="logo.png" class="companyLogo" />
+        </div>
+        <nav class="nav-links">
+          <a href="about.html">About us</a>
+          <a href="offers.html">Offers</a>
+          <a href="bookings.html">My Bookings</a>
+          <a href="support.html">Support</a>
+        </nav>
+      </div>
+      <div class="topbar-actions">
+        <span class="contact-pill">📞 +91 99583 30665</span>
+        <button class="primary-btn">Login / Signup</button>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero-section">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <div class="hero-pill">Flight</div>
+            <h1>Travel Beyond Your<span> Imagination</span></h1>
+            <p>Book flights, hotels, cruises and more with best prices & exclusive offers.</p>
+            <div class="hero-highlights">
+              <div>
+                <strong>+500</strong>
+                <span>Flights daily</span>
+              </div>
+              <div>
+                <strong>Best Price</strong>
+                <span>Guaranteed fares</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual"></div>
+        </div>
+
+        <section class="search-card card">
+          <div class="search-top">
+            <div class="search-tabs">
+              <button class="search-tab active">Flight</button>
+              <button class="search-tab">Hotel</button>
+              <button class="search-tab">Cruise</button>
+              <button class="search-tab">MICE</button>
+              <button class="search-tab">Visa</button>
+              <button class="holiday-tab">Holidays</button>
+            </div>
+          </div>
+
+          <div class="trip-toggle" id="flightTypeToggle">
+            <label class="toggle-pill active"><input type="radio" name="flightType" value="one-way" checked /> One way</label>
+            <label class="toggle-pill"><input type="radio" name="flightType" value="round-trip" /> Round trip</label>
+            <label class="toggle-pill"><input type="radio" name="flightType" value="multi-city" /> Multi city</label>
+          </div>
+
+          <form id="flightForm" class="search-grid search-form">
+            <div class="field">
+              <label>From</label>
+              <input id="fromInput" type="text" value="Delhi (DEL)" />
+            </div>
+            <div class="field">
+              <label>To</label>
+              <input id="toInput" type="text" value="Mumbai (BOM)" />
+            </div>
+            <div class="field">
+              <label>Depart</label>
+              <input id="departDate" type="date" value="2026-05-12" />
+            </div>
+            <div class="field">
+              <label>Travellers & Class</label>
+              <select id="travellerSelect">
+                <option>1 Traveller, Economy</option>
+                <option>2 Travellers, Business</option>
+                <option>4 Travellers, Business</option>
+              </select>
+            </div>
+            <div class="field full-width">
+              <button type="submit" class="primary-btn full big">Search Flights</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="feature-row">
+          <div class="feature-item">
+            <span class="feature-icon">✓</span>
+            <div>
+              <strong>Best Price</strong>
+              <p>Guaranteed</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">💳</span>
+            <div>
+              <strong>Easy EMI</strong>
+              <p>Options available</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">⏰</span>
+            <div>
+              <strong>24/7 Support</strong>
+              <p>Always available</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🔁</span>
+            <div>
+              <strong>Easy Cancellations</strong>
+              <p>Flexible policy</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">⭐</span>
+            <div>
+              <strong>Trusted</strong>
+              <p>By thousands</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="top-destinations card">
+          <div class="section-title-row">
+            <h2>Top Destinations</h2>
+            <a href="#" class="view-all">View all</a>
+          </div>
+          <div class="carousel-container">
+            <button class="carousel-control prev" type="button" aria-label="Scroll previous destinations">‹</button>
+            <div class="destination-grid">
+              <article class="destination-card" style="background-image:url('https://images.unsplash.com/photo-1504355080015-2e4bbc0b158b?auto=format&fit=crop&w=900&q=80');">
+                <div class="destination-content">
+                  <span>Dubai</span>
+                  <strong>From ₹11,499</strong>
+                </div>
+              </article>
+              <article class="destination-card" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80');">
+                <div class="destination-content">
+                  <span>Bali</span>
+                  <strong>From ₹11,499</strong>
+                </div>
+              </article>
+              <article class="destination-card" style="background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80');">
+                <div class="destination-content">
+                  <span>Singapore</span>
+                  <strong>From ₹7,499</strong>
+                </div>
+              </article>
+              <article class="destination-card" style="background-image:url('https://images.unsplash.com/photo-1512453979778-5ea266f8880c?auto=format&fit=crop&w=900&q=80');">
+                <div class="destination-content">
+                  <span>Bangkok</span>
+                  <strong>From ₹7,099</strong>
+                </div>
+              </article>
+              <article class="destination-card" style="background-image:url('https://images.unsplash.com/photo-1501889088094-438145e7c511?auto=format&fit=crop&w=900&q=80');">
+                <div class="destination-content">
+                  <span>London</span>
+                  <strong>From ₹22,599</strong>
+                </div>
+              </article>
+            </div>
+            <button class="carousel-control next" type="button" aria-label="Scroll next destinations">›</button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <section class="App-section">
+        <h2>Download our app</h2>
+      <section id="content-body"> 
+  <!-- Target container for the custom banner -->
+  <div id="custom-ad-container"></div>
+</section>
+  <div class="app-download-section">
+          <div class="app-download-content">
+            <div class="app-store-links">
+              <a href="www.machtravel.com" class="app-store-link">GooglePlay App Store</a>
+            </div>
+          </div>
+         </div>
+    </section>
+
+    <footer class="footer">
+      <div class="brand-section">
+        <div class="logo-container">
+          <img src="logo.png" class="logo-image" alt="Mach Travel" />
+          <div class="social-links">
+            <a href="#" class="social-icon facebook" aria-label="Facebook">F</a>
+            <a href="#" class="social-icon linkedin" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-icon instagram" aria-label="Instagram">I</a>
+            <a href="#" class="social-icon x" aria-label="X">X</a>
+          </div>
+        </div>
+         <div class="footer-description">
+        <p>Your trusted partner for booking flights and hotels bringing the experiance to you through our comprehensive travel solutions.</p>
+      </div> 
+      </div>
+      <div>
+        <h4>Discover</h4>
+        <a href="#">Scan and pay</a>
+        <a href="#">Offers</a>
+        <a href="#">Blog</a>
+        <a href="#">International flight</a>
+        <a href="#">Services</a>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <a href="#">Flight</a>
+        <a href="#">Hotels</a>
+        <a href="#">Cruise</a>
+        <a href="#">MICE</a>
+        <a href="#">Visa</a>
+      </div>
+      <div>
+        <h4>Our Company</h4>
+        <a href="#">About us</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+        <div>
+        <h4>Help &Support</h4>
+        <a href="#">FAQs</a>
+        <a href="#">Contact Us</a>
+        <span>Contact: +91 99583 30665</span>
+      </div>
+      <div>
+        <h4>Subscribe to our news letter</h4>
+        <h5>Get the latest offers and updates</h5>
+        <div class="newsletter-row">
+          <input id="footerEmail" type="email" placeholder="Enter email" />
+          <button id="footerJoinBtn" class="primary-btn">Subscribe</button>
+        </div>
+        <p id="footerMessage" class="footer-message" aria-live="polite"></p>
+      </div>  
+      <div class="footer-bottom">
+    <p>&copy; 2026 MACH travel Solutions. All Rights Reserved.</p>
+  </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
